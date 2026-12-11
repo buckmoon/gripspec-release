@@ -1,6 +1,6 @@
 cask "gripspec-dashboard" do
-  version "0.7.16"
-  sha256 "92f14c37e5edb8c83219976c114f23572046527e28bb82d4c9025cc8b364430c"
+  version "0.7.17"
+  sha256 "3691561b452db1dd19b67ac3c1c5abcd624bd89e50988c3f62796cff2daf17ba"
 
   url "https://github.com/buckmoon/gripspec-release/releases/download/v#{version}/GripSpec-Dashboard-#{version}-arm64.dmg"
   name "GripSpec Dashboard"
