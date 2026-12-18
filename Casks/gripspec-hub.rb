@@ -1,6 +1,6 @@
 cask "gripspec-hub" do
-  version "0.7.17"
-  sha256 "33bfc0b7777f1db42dc5171ed708693f4a9f2cff5772bef1ace66e9e485dd4c3"
+  version "0.7.18"
+  sha256 "e08abd8faf65d045cdaff67b30cfdf1632af1f86ede1d7e01d0a2356161a9ec0"
 
   url "https://github.com/buckmoon/gripspec-release/releases/download/v#{version}/GripSpec-Hub-#{version}-arm64.dmg"
   name "GripSpec Hub"
